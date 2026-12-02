@@ -54,7 +54,7 @@ jobs:
           host: "miguelcolmenares.com/npm-auto-build"
       # Installs the site, builds it, checks it, and uploads the Pages artifact.
       # Pinned by commit SHA like every action of this repository (the tag is v0.3.0).
-      - uses: miguelcolmenares/docs-sitekit@bf896fcbda7323bf1c4cce1376236b240c6e9054 # v0.3.0
+      - uses: miguelcolmenares/docs-sitekit@8c178e0e8b66620cf4eea7269b4a632f719e0a3d # v0.5.0
         with:
           version: 0.3.0
 
